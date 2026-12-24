@@ -69,7 +69,7 @@ export const invoiceFields: INodeProperties[] = [
 			],
 			sale_condition: 'Contado',
 		},
-		'Fields of the invoice, as in the <a href="https://afipsdk.com/docs/facturasdk/invoices">Factura SDK documentation</a>. The example is a Factura B; there is a complete example for every type: <a href="https://afipsdk.com/docs/facturasdk/invoice-a">A</a>, <a href="https://afipsdk.com/docs/facturasdk/invoice-b">B</a>, <a href="https://afipsdk.com/docs/facturasdk/invoice-c">C</a>, <a href="https://afipsdk.com/docs/facturasdk/invoice-e">E (export)</a> and <a href="https://afipsdk.com/docs/facturasdk/invoice-t">T (tourism)</a>, with their credit and debit notes.',
+		'Fields of the invoice, as in the <a href="https://afipsdk.com/docs/facturasdk/invoices">Factura SDK documentation</a>. The example is a Factura B; there is a complete example for every type: <a href="https://afipsdk.com/docs/facturasdk/invoice-a">A</a>, <a href="https://afipsdk.com/docs/facturasdk/invoice-b">B</a>, <a href="https://afipsdk.com/docs/facturasdk/invoice-c">C</a>, <a href="https://afipsdk.com/docs/facturasdk/invoice-e">E (export)</a>, <a href="https://afipsdk.com/docs/facturasdk/invoice-t">T (tourism)</a>, <a href="https://afipsdk.com/docs/facturasdk/invoice-a-withholding">A con leyenda</a> and the <a href="https://afipsdk.com/docs/facturasdk/invoice-fce-a">FCE A</a>, <a href="https://afipsdk.com/docs/facturasdk/invoice-fce-b">FCE B</a> and <a href="https://afipsdk.com/docs/facturasdk/invoice-fce-c">FCE C</a> (Facturas de Crédito Electrónica MiPyMEs, with the fce block), with their credit and debit notes.',
 	),
 	{
 		displayName: 'Idempotency Key',
@@ -117,7 +117,7 @@ export const invoiceFields: INodeProperties[] = [
 			type: 'number',
 			default: 6,
 			description:
-				'Type of invoice as in ARCA: 1 Factura A, 6 Factura B, 11 Factura C, 19 Factura E (export), 195 Factura T (tourism), and their notes (2, 3, 7, 8, 12, 13, 20, 21, 196, 197)',
+				'Type of invoice as in ARCA: 1 Factura A, 6 Factura B, 11 Factura C, 19 Factura E (export), 195 Factura T (tourism), 51 Factura A con leyenda, 201, 206 and 211 Factura FCE A, B and C (MiPyMEs), and their notes (2, 3, 7, 8, 12, 13, 20, 21, 52, 53, 196, 197, 202, 203, 207, 208, 212, 213)',
 		},
 		{
 			displayName: 'Created From',
