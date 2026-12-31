@@ -39,9 +39,10 @@ export function verifyWebhookSignature(
 
 	const fresh = Math.abs(Math.floor(Date.now() / 1000) - timestamp) <= toleranceSeconds;
 
-	return (
-		fresh &&
-		received.length === expected.length &&
-		timingSafeEqual(Buffer.from(received), Buffer.from(expected))
-	);
+	// Compared as bytes: timingSafeEqual needs the same byte length, and a signature with
+	// non-ASCII characters has more bytes than characters
+	const receivedBytes = Buffer.from(received);
+	const expectedBytes = Buffer.from(expected);
+
+	return fresh && receivedBytes.length === expectedBytes.length && timingSafeEqual(receivedBytes, expectedBytes);
 }
